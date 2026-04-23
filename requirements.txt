@@ -1,0 +1,19 @@
+# Task 3 Multi-target Localization & Control
+# 当前依赖（暂时只用标准库）
+
+# 推荐 Python 版本：3.9+
+
+# 开发工具（可选）
+# pandas>=1.3.0       # 用于分析 CSV 结果
+# matplotlib>=3.4.0   # 用于可视化控制曲线
+
+# 注意：
+# - task3_core.py：100% 标准库（dataclass, enum, typing, math）
+# - task3_pc.py：使用 json, csv, argparse, pathlib（全部标准库）
+# - generate_scenarios.py：使用 json, pathlib, math（全部标准库）
+
+# 当迁移到树莓派时，可能需要添加：
+# RPi.GPIO>=0.7.0        # GPIO 控制
+# board                   # 树莓派引脚定义
+# digitalio              # 数字 I/O（或使用 gpiozero）
+# gpiozero>=1.5.1        # 高级 GPIO 库（推荐）
